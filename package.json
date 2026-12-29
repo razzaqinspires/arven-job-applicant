@@ -1,0 +1,22 @@
+{
+  "name": "arven-job-applicant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Approval-based, individualized Gmail job application manager",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/db.js && node --check src/gmail.js && node --check src/worker.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "helmet": "^8.0.0",
+    "mime-types": "^2.1.35"
+  }
+}
