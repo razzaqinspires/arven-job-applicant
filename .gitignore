@@ -1,0 +1,26 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+coverage/
+*.log
+npm-debug.log*
+
+# Local database and backups
+data/*.sqlite
+data/*.sqlite-*
+data/*.db
+data/*.db-*
+
+# Personal attachments must never be committed
+uploads/*
+!uploads/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
