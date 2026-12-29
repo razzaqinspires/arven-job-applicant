@@ -29,7 +29,7 @@ export async function exchangeCode(code) {
 }
 
 function encodeHeader(value) {
-  return `=?UTF-8?B?${Buffer.from(value, "utf8").toString("base64")} ?=`.replace(" ?=", "?=");
+  return `=?UTF-8?B?${Buffer.from(value, "utf8").toString("base64")}?=`;
 }
 function base64url(input) {
   return Buffer.from(input).toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
